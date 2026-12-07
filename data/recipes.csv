@@ -1,0 +1,109 @@
+recipe_id,recipe_name,meal_type,diet,calories,ingredients,prep_minutes,cuisine
+R001,Idli with Sambar,Breakfast,Veg,320,idli:3:pieces;sambar:150:ml;coconut chutney:30:g,20,South Indian
+R002,Rava Upma,Breakfast,Vegan,290,rava:60:g;onion:40:g;carrot:30:g;peas:25:g;oil:5:ml,20,South Indian
+R003,Ven Pongal,Breakfast,Veg,360,rice:50:g;moong dal:35:g;ghee:8:g;black pepper:2:g;ginger:5:g,25,South Indian
+R004,Masala Dosa,Breakfast,Vegan,410,dosa batter:180:g;potato:100:g;onion:30:g;mustard seeds:2:g;oil:8:ml,25,South Indian
+R005,Pesarattu,Breakfast,Vegan,300,green gram:70:g;ginger:5:g;green chilli:5:g;onion:25:g;oil:5:ml,20,South Indian
+R006,Vegetable Semiya Upma,Breakfast,Vegan,305,vermicelli:60:g;carrot:25:g;beans:25:g;onion:30:g;oil:5:ml,20,South Indian
+R007,Appam with Vegetable Stew,Breakfast,Vegan,340,appam:2:pieces;coconut milk:100:ml;potato:60:g;carrot:30:g;beans:25:g,30,South Indian
+R008,Adai with Avial,Breakfast,Vegan,390,rice:35:g;toor dal:20:g;chana dal:20:g;mixed vegetables:100:g;coconut:15:g,30,South Indian
+R009,Ragi Dosa,Breakfast,Vegan,280,ragi flour:55:g;rice flour:20:g;onion:25:g;cumin:2:g;oil:5:ml,18,South Indian
+R010,Poha with Peanuts,Breakfast,Vegan,330,poha:65:g;peanuts:12:g;onion:30:g;potato:40:g;lemon juice:10:ml,18,Indian
+R011,Aloo Paratha with Curd,Breakfast,Veg,430,whole wheat flour:70:g;potato:100:g;curd:80:g;oil:5:ml,30,North Indian
+R012,Besan Chilla,Breakfast,Vegan,285,besan:60:g;onion:25:g;tomato:25:g;spinach:20:g;oil:5:ml,18,Indian
+R013,Paneer Bhurji Toast,Breakfast,Veg,390,paneer:80:g;whole wheat bread:2:slices;tomato:30:g;onion:25:g;oil:5:ml,15,North Indian
+R014,Masala Omelette Toast,Breakfast,Non-Veg,370,egg:2:pieces;whole wheat bread:2:slices;onion:20:g;tomato:20:g;oil:5:ml,12,Continental
+R015,Boiled Egg and Banana,Breakfast,Non-Veg,260,egg:2:pieces;banana:1:piece;whole wheat toast:1:slice,10,Continental
+R016,Vegetable Oats Porridge,Breakfast,Vegan,280,oats:50:g;carrot:30:g;peas:30:g;water:200:ml;olive oil:3:ml,15,Continental
+R017,Banana Peanut Butter Oats,Breakfast,Vegan,390,oats:50:g;banana:80:g;peanut butter:15:g;soy milk:150:ml;chia seeds:5:g,10,Continental
+R018,Greek Yogurt Fruit Bowl,Breakfast,Veg,310,Greek yogurt:150:g;apple:60:g;banana:50:g;rolled oats:20:g;honey:5:g,8,Continental
+R019,Continental Vegetable Sandwich,Breakfast,Veg,340,whole wheat bread:2:slices;cheese:25:g;cucumber:30:g;tomato:30:g;lettuce:15:g,12,Continental
+R020,Mediterranean Hummus Toast,Breakfast,Vegan,320,whole grain bread:2:slices;hummus:45:g;cucumber:30:g;tomato:30:g;olive oil:3:ml,10,Continental
+R021,Scrambled Eggs with Spinach,Breakfast,Non-Veg,300,egg:2:pieces;spinach:40:g;milk:20:ml;onion:15:g;olive oil:5:ml,12,Indian
+R022,Ragi Banana Pancakes,Breakfast,Veg,345,ragi flour:45:g;banana:80:g;egg:1:piece;milk:60:ml;baking powder:2:g,15,South Indian
+R023,Chickpea Sundal Bowl,Breakfast,Vegan,310,chickpeas:100:g;grated coconut:10:g;mustard seeds:2:g;curry leaves:2:g;lemon juice:8:ml,15,North Indian
+R024,Methi Thepla with Yogurt,Breakfast,Veg,350,whole wheat flour:65:g;methi leaves:25:g;curd:80:g;oil:5:ml;sesame seeds:3:g,20,Indian
+R025,Corn Capsicum Poha,Breakfast,Vegan,315,poha:60:g;sweet corn:35:g;capsicum:30:g;onion:25:g;oil:5:ml,18,Indian
+R026,Millet Vegetable Porridge,Breakfast,Vegan,275,foxtail millet:50:g;carrot:25:g;beans:25:g;peas:20:g;water:220:ml,22,Indian
+R027,Chicken Keema Pav,Breakfast,Non-Veg,445,chicken mince:100:g;pav:2:pieces;onion:30:g;tomato:30:g;oil:5:ml,25,Indian
+R028,Tuna Egg Breakfast Wrap,Breakfast,Non-Veg,405,tuna:70:g;egg:1:piece;whole wheat tortilla:1:piece;lettuce:20:g;yogurt:15:g,12,Continental
+R029,Vegetable Millet Idli,Breakfast,Vegan,300,millet idli batter:160:g;carrot:20:g;beans:20:g;peas:20:g;sambar:100:ml,25,South Indian
+R030,Tomato Cheese Omelette,Breakfast,Non-Veg,330,egg:2:pieces;tomato:40:g;cheese:15:g;onion:15:g;oil:4:ml,12,Continental
+R031,Apple Cinnamon Overnight Oats,Breakfast,Vegan,350,oats:50:g;soy milk:150:ml;apple:70:g;chia seeds:5:g;cinnamon:1:g,8,Continental
+R032,Peanut Butter Banana Toast,Breakfast,Vegan,360,whole wheat bread:2:slices;peanut butter:20:g;banana:70:g,7,Continental
+R033,Vegetable Uttapam,Breakfast,Vegan,340,dosa batter:180:g;onion:25:g;tomato:25:g;capsicum:20:g;oil:5:ml,20,South Indian
+R034,Tofu Scramble Wrap,Breakfast,Vegan,370,tofu:100:g;whole wheat tortilla:1:piece;tomato:25:g;spinach:25:g;olive oil:4:ml,15,Asian
+R035,Spinach Corn Sandwich,Breakfast,Veg,380,whole wheat bread:2:slices;spinach:40:g;sweet corn:35:g;cheese:25:g;milk:15:ml,15,Continental
+R036,Kerala Puttu with Kadala Curry,Breakfast,Vegan,420,puttu flour:70:g;black chickpeas:100:g;coconut:15:g;onion:25:g;tomato:30:g,30,South Indian
+R037,Vegetable Biryani with Raita,Lunch,Veg,520,basmati rice:100:g;carrot:35:g;beans:30:g;peas:25:g;curd:80:g,40,North Indian
+R038,Chicken Biryani,Lunch,Non-Veg,620,basmati rice:100:g;chicken:150:g;onion:50:g;curd:40:g;oil:10:ml,45,North Indian
+R039,Lemon Rice with Peanuts,Lunch,Vegan,430,cooked rice:220:g;peanuts:15:g;lemon juice:15:ml;mustard seeds:2:g;oil:5:ml,15,South Indian
+R040,Curd Rice with Pomegranate,Lunch,Veg,390,cooked rice:200:g;curd:120:g;pomegranate:30:g;ginger:3:g;mustard seeds:2:g,10,South Indian
+R041,Sambar Rice,Lunch,Vegan,450,cooked rice:180:g;toor dal:45:g;drumstick:35:g;carrot:30:g;tamarind:10:g,30,South Indian
+R042,Rajma Chawal,Lunch,Vegan,510,cooked rice:180:g;rajma:130:g;tomato:60:g;onion:40:g;oil:5:ml,35,North Indian
+R043,Chole with Jeera Rice,Lunch,Vegan,540,cooked rice:170:g;chickpeas:130:g;tomato:50:g;onion:40:g;cumin:2:g,35,North Indian
+R044,Paneer Butter Masala with Roti,Lunch,Veg,610,paneer:120:g;tomato:100:g;cream:20:ml;butter:8:g;whole wheat roti:2:pieces,30,North Indian
+R045,Palak Paneer with Rice,Lunch,Veg,560,paneer:100:g;spinach:120:g;cooked rice:160:g;onion:30:g;oil:5:ml,30,North Indian
+R046,Kadai Vegetable with Chapati,Lunch,Vegan,470,mixed vegetables:180:g;tomato:60:g;onion:40:g;whole wheat chapati:2:pieces;oil:7:ml,30,South Indian
+R047,Aloo Gobi with Roti,Lunch,Vegan,460,potato:100:g;cauliflower:130:g;tomato:40:g;whole wheat roti:2:pieces;oil:6:ml,25,North Indian
+R048,Dal Tadka with Rice,Lunch,Veg,500,toor dal:70:g;cooked rice:170:g;tomato:40:g;onion:30:g;ghee:5:g,30,North Indian
+R049,Vegetable Pulao,Lunch,Vegan,455,basmati rice:90:g;carrot:30:g;beans:30:g;peas:30:g;oil:7:ml,30,North Indian
+R050,Egg Fried Rice,Lunch,Non-Veg,530,cooked rice:220:g;egg:2:pieces;carrot:30:g;beans:25:g;soy sauce:10:ml,20,Asian
+R051,Chicken Curry with Rice,Lunch,Non-Veg,590,chicken:150:g;cooked rice:180:g;onion:40:g;tomato:50:g;coconut milk:30:ml,35,Indian
+R052,Fish Curry with Steamed Rice,Lunch,Non-Veg,560,fish:140:g;cooked rice:180:g;tamarind:15:g;tomato:40:g;onion:30:g,30,Indian
+R053,Kerala Vegetable Avial Meal,Lunch,Vegan,480,mixed vegetables:180:g;coconut:20:g;raw banana:60:g;cooked rice:160:g;coconut oil:5:ml,30,South Indian
+R054,Cabbage Poriyal Rice Bowl,Lunch,Vegan,420,cooked rice:180:g;cabbage:120:g;grated coconut:12:g;urad dal:5:g;oil:5:ml,20,South Indian
+R055,Mushroom Peas Masala with Roti,Lunch,Vegan,475,mushroom:100:g;peas:60:g;tomato:50:g;onion:35:g;whole wheat roti:2:pieces,25,North Indian
+R056,Soya Chunk Pulao,Lunch,Vegan,490,basmati rice:85:g;soya chunks:35:g;carrot:25:g;peas:25:g;onion:30:g,30,North Indian
+R057,Chicken Shawarma Rice Bowl,Lunch,Non-Veg,610,chicken:140:g;cooked rice:170:g;cucumber:40:g;tomato:40:g;garlic sauce:25:g,25,Indian
+R058,Mediterranean Chickpea Salad,Lunch,Vegan,390,chickpeas:120:g;cucumber:60:g;tomato:60:g;red onion:20:g;olive oil:8:ml,15,Continental
+R059,Greek Chicken Grain Bowl,Lunch,Non-Veg,560,chicken:130:g;bulgur wheat:100:g;cucumber:40:g;tomato:40:g;feta cheese:20:g,25,Indian
+R060,Pasta Arrabbiata,Lunch,Vegan,480,whole wheat pasta:90:g;tomato:120:g;garlic:6:g;chilli flakes:2:g;olive oil:8:ml,25,Continental
+R061,Creamy Mushroom Pasta,Lunch,Veg,590,pasta:90:g;mushroom:100:g;milk:80:ml;cheese:20:g;butter:6:g,25,Continental
+R062,Grilled Chicken Sandwich,Lunch,Non-Veg,495,chicken breast:120:g;whole wheat bread:2:slices;lettuce:20:g;tomato:30:g;mayonnaise:10:g,18,Continental
+R063,Vegetable Quesadilla,Lunch,Veg,510,whole wheat tortilla:2:pieces;cheese:45:g;capsicum:40:g;corn:35:g;onion:20:g,20,Indian
+R064,Falafel Pita Pocket,Lunch,Vegan,470,falafel:100:g;pita bread:1:piece;lettuce:25:g;tomato:30:g;tahini:15:g,20,Indian
+R065,Tomato Basil Rice with Fish,Lunch,Non-Veg,520,cooked rice:170:g;fish fillet:130:g;tomato:80:g;basil:5:g;olive oil:6:ml,25,Indian
+R066,Baked Vegetable Rice,Lunch,Veg,500,cooked rice:180:g;broccoli:50:g;carrot:40:g;cheese:25:g;milk:50:ml,30,Indian
+R067,Millet Khichdi,Lunch,Vegan,430,foxtail millet:60:g;moong dal:35:g;carrot:30:g;peas:25:g;oil:5:ml,25,North Indian
+R068,Chicken Keema with Chapati,Lunch,Non-Veg,570,chicken mince:140:g;whole wheat chapati:2:pieces;tomato:50:g;onion:40:g;oil:7:ml,30,Indian
+R069,Egg Curry with Rice,Lunch,Non-Veg,540,egg:2:pieces;cooked rice:180:g;tomato:70:g;onion:40:g;coconut milk:25:ml,25,Indian
+R070,Black Bean Burrito Bowl,Lunch,Vegan,520,cooked rice:150:g;black beans:100:g;corn:40:g;salsa:40:g;avocado:35:g,20,Indian
+R071,Lentil Mediterranean Couscous,Lunch,Vegan,455,couscous:80:g;cooked lentils:100:g;cucumber:35:g;tomato:35:g;olive oil:6:ml,20,Indian
+R072,Tandoori Chicken with Jeera Rice,Lunch,Non-Veg,585,chicken:160:g;curd:40:g;cooked rice:170:g;cumin:3:g;ginger garlic paste:10:g,35,Indian
+R073,Moong Dal Khichdi,Dinner,Vegan,390,rice:55:g;moong dal:45:g;carrot:25:g;peas:25:g;turmeric:2:g,25,North Indian
+R074,Vegetable Clear Soup with Toast,Dinner,Vegan,260,cabbage:40:g;carrot:35:g;beans:30:g;vegetable stock:250:ml;whole wheat bread:1:slice,20,Continental
+R075,Tomato Soup and Paneer Tikka,Dinner,Veg,420,tomato:180:g;paneer:100:g;onion:20:g;curd:25:g;whole wheat bread:1:slice,25,North Indian
+R076,Grilled Paneer Salad,Dinner,Veg,390,paneer:100:g;lettuce:40:g;cucumber:50:g;tomato:50:g;olive oil:5:ml,15,North Indian
+R077,Vegetable Dalia,Dinner,Vegan,350,broken wheat:60:g;carrot:30:g;beans:25:g;peas:25:g;onion:20:g,25,North Indian
+R078,Roti with Lauki Chana Dal,Dinner,Vegan,430,whole wheat roti:2:pieces;bottle gourd:100:g;chana dal:45:g;tomato:35:g;oil:5:ml,30,North Indian
+R079,Methi Dal with Rice,Dinner,Vegan,420,moong dal:55:g;methi leaves:35:g;cooked rice:150:g;tomato:35:g;oil:5:ml,25,North Indian
+R080,Vegetable Stuffed Capsicum,Dinner,Vegan,330,capsicum:1:piece;potato:60:g;peas:30:g;carrot:25:g;oil:5:ml,25,Indian
+R081,Tofu Stir Fry with Brown Rice,Dinner,Vegan,460,tofu:120:g;brown rice:160:g;broccoli:50:g;capsicum:35:g;soy sauce:10:ml,20,Asian
+R082,Chickpea Spinach Curry,Dinner,Vegan,430,chickpeas:120:g;spinach:80:g;tomato:60:g;onion:30:g;coconut milk:25:ml,25,Indian
+R083,Vegetable Hakka Noodles,Dinner,Vegan,470,noodles:90:g;cabbage:40:g;carrot:35:g;capsicum:30:g;soy sauce:12:ml,20,Asian
+R084,Chicken Pepper Fry with Roti,Dinner,Non-Veg,520,chicken:150:g;whole wheat roti:2:pieces;onion:40:g;black pepper:3:g;oil:7:ml,30,North Indian
+R085,Chicken Vegetable Soup,Dinner,Non-Veg,310,chicken breast:90:g;carrot:35:g;beans:30:g;vegetable stock:250:ml;garlic:5:g,25,Continental
+R086,Grilled Fish with Sauteed Vegetables,Dinner,Non-Veg,430,fish fillet:150:g;broccoli:60:g;carrot:40:g;olive oil:7:ml;lemon juice:10:ml,20,Continental
+R087,Egg Bhurji with Chapati,Dinner,Non-Veg,440,egg:2:pieces;whole wheat chapati:2:pieces;onion:35:g;tomato:35:g;oil:5:ml,15,Indian
+R088,Chicken Tikka Salad,Dinner,Non-Veg,390,chicken breast:130:g;curd:30:g;lettuce:50:g;cucumber:40:g;tomato:40:g,25,North Indian
+R089,Baked Herb Chicken and Potato,Dinner,Non-Veg,520,chicken:150:g;potato:120:g;carrot:40:g;olive oil:8:ml;mixed herbs:2:g,35,Indian
+R090,Lentil Vegetable Soup,Dinner,Vegan,320,red lentils:60:g;carrot:40:g;celery:20:g;tomato:60:g;vegetable stock:250:ml,25,Continental
+R091,Mediterranean Roasted Vegetable Bowl,Dinner,Vegan,400,couscous:65:g;zucchini:60:g;eggplant:50:g;bell pepper:40:g;olive oil:7:ml,30,Indian
+R092,Whole Wheat Pesto Pasta,Dinner,Veg,510,whole wheat pasta:85:g;basil pesto:25:g;cherry tomato:60:g;parmesan:15:g;olive oil:3:ml,20,Continental
+R093,Vegetable Frittata,Dinner,Non-Veg,350,egg:2:pieces;spinach:35:g;tomato:35:g;onion:20:g;milk:20:ml,18,Indian
+R094,Stuffed Sweet Potato with Beans,Dinner,Vegan,410,sweet potato:180:g;black beans:90:g;tomato:35:g;corn:25:g;lime juice:8:ml,30,Indian
+R095,Cauliflower Peas Masala,Dinner,Vegan,360,cauliflower:150:g;peas:50:g;tomato:60:g;onion:30:g;coconut milk:25:ml,25,Indian
+R096,Soya Chunk Curry with Rice,Dinner,Vegan,480,soya chunks:45:g;cooked rice:160:g;tomato:50:g;onion:35:g;oil:6:ml,30,Indian
+R097,Vegetable Tofu Lettuce Cups,Dinner,Vegan,300,tofu:100:g;lettuce:60:g;carrot:35:g;capsicum:30:g;soy sauce:8:ml,18,Asian
+R098,Grilled Chicken Wrap,Dinner,Non-Veg,460,chicken breast:120:g;whole wheat tortilla:1:piece;lettuce:25:g;tomato:30:g;yogurt:20:g,18,Continental
+R099,Baked Fish with Lemon Couscous,Dinner,Non-Veg,470,fish fillet:140:g;couscous:65:g;lemon juice:12:ml;zucchini:40:g;olive oil:6:ml,25,Indian
+R100,Minestrone Soup,Dinner,Vegan,330,kidney beans:50:g;pasta:25:g;carrot:35:g;tomato:70:g;vegetable stock:250:ml,30,Continental
+R101,Vegetable Ratatouille with Rice,Dinner,Vegan,390,eggplant:60:g;zucchini:60:g;tomato:80:g;bell pepper:35:g;cooked rice:130:g,30,Indian
+R102,Paneer Bhurji with Millet Roti,Dinner,Veg,490,paneer:100:g;onion:30:g;tomato:40:g;millet roti:2:pieces;oil:5:ml,20,North Indian
+R103,Kerala Egg Roast with Appam,Dinner,Non-Veg,470,egg:2:pieces;appam:2:pieces;onion:50:g;tomato:40:g;coconut oil:5:ml,30,South Indian
+R104,Cabbage Carrot Kootu,Dinner,Vegan,340,cabbage:100:g;carrot:50:g;moong dal:35:g;coconut:12:g;cumin:2:g,25,North Indian
+R105,Mushroom Barley Soup,Dinner,Vegan,315,mushroom:100:g;barley:45:g;carrot:30:g;onion:25:g;vegetable stock:250:ml,30,Continental
+R106,Continental Baked Potato with Beans,Dinner,Vegan,420,potato:180:g;baked beans:100:g;tomato:30:g;spring onion:10:g;olive oil:4:ml,25,Indian
+R107,Quinoa Vegetable Pilaf,Dinner,Vegan,430,quinoa:70:g;carrot:30:g;peas:30:g;beans:25:g;olive oil:5:ml,25,Indian
+R108,Lemon Garlic Prawns with Rice,Dinner,Non-Veg,490,prawns:140:g;cooked rice:160:g;garlic:6:g;lemon juice:12:ml;olive oil:6:ml,18,Indian

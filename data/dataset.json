@@ -1,0 +1,1082 @@
+[
+  {
+    "recipe_id":"R001",
+    "recipe_name":"Idli with Sambar",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":320,
+    "ingredients":"idli:3:pieces;sambar:150:ml;coconut chutney:30:g",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R002",
+    "recipe_name":"Rava Upma",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":290,
+    "ingredients":"rava:60:g;onion:40:g;carrot:30:g;peas:25:g;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R003",
+    "recipe_name":"Ven Pongal",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":360,
+    "ingredients":"rice:50:g;moong dal:35:g;ghee:8:g;black pepper:2:g;ginger:5:g",
+    "prep_minutes":25,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R004",
+    "recipe_name":"Masala Dosa",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":410,
+    "ingredients":"dosa batter:180:g;potato:100:g;onion:30:g;mustard seeds:2:g;oil:8:ml",
+    "prep_minutes":25,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R005",
+    "recipe_name":"Pesarattu",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":300,
+    "ingredients":"green gram:70:g;ginger:5:g;green chilli:5:g;onion:25:g;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R006",
+    "recipe_name":"Vegetable Semiya Upma",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":305,
+    "ingredients":"vermicelli:60:g;carrot:25:g;beans:25:g;onion:30:g;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R007",
+    "recipe_name":"Appam with Vegetable Stew",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":340,
+    "ingredients":"appam:2:pieces;coconut milk:100:ml;potato:60:g;carrot:30:g;beans:25:g",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R008",
+    "recipe_name":"Adai with Avial",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":390,
+    "ingredients":"rice:35:g;toor dal:20:g;chana dal:20:g;mixed vegetables:100:g;coconut:15:g",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R009",
+    "recipe_name":"Ragi Dosa",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":280,
+    "ingredients":"ragi flour:55:g;rice flour:20:g;onion:25:g;cumin:2:g;oil:5:ml",
+    "prep_minutes":18,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R010",
+    "recipe_name":"Poha with Peanuts",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":330,
+    "ingredients":"poha:65:g;peanuts:12:g;onion:30:g;potato:40:g;lemon juice:10:ml",
+    "prep_minutes":18,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R011",
+    "recipe_name":"Aloo Paratha with Curd",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":430,
+    "ingredients":"whole wheat flour:70:g;potato:100:g;curd:80:g;oil:5:ml",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R012",
+    "recipe_name":"Besan Chilla",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":285,
+    "ingredients":"besan:60:g;onion:25:g;tomato:25:g;spinach:20:g;oil:5:ml",
+    "prep_minutes":18,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R013",
+    "recipe_name":"Paneer Bhurji Toast",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":390,
+    "ingredients":"paneer:80:g;whole wheat bread:2:slices;tomato:30:g;onion:25:g;oil:5:ml",
+    "prep_minutes":15,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R014",
+    "recipe_name":"Masala Omelette Toast",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":370,
+    "ingredients":"egg:2:pieces;whole wheat bread:2:slices;onion:20:g;tomato:20:g;oil:5:ml",
+    "prep_minutes":12,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R015",
+    "recipe_name":"Boiled Egg and Banana",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":260,
+    "ingredients":"egg:2:pieces;banana:1:piece;whole wheat toast:1:slice",
+    "prep_minutes":10,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R016",
+    "recipe_name":"Vegetable Oats Porridge",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":280,
+    "ingredients":"oats:50:g;carrot:30:g;peas:30:g;water:200:ml;olive oil:3:ml",
+    "prep_minutes":15,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R017",
+    "recipe_name":"Banana Peanut Butter Oats",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":390,
+    "ingredients":"oats:50:g;banana:80:g;peanut butter:15:g;soy milk:150:ml;chia seeds:5:g",
+    "prep_minutes":10,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R018",
+    "recipe_name":"Greek Yogurt Fruit Bowl",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":310,
+    "ingredients":"Greek yogurt:150:g;apple:60:g;banana:50:g;rolled oats:20:g;honey:5:g",
+    "prep_minutes":8,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R019",
+    "recipe_name":"Continental Vegetable Sandwich",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":340,
+    "ingredients":"whole wheat bread:2:slices;cheese:25:g;cucumber:30:g;tomato:30:g;lettuce:15:g",
+    "prep_minutes":12,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R020",
+    "recipe_name":"Mediterranean Hummus Toast",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":320,
+    "ingredients":"whole grain bread:2:slices;hummus:45:g;cucumber:30:g;tomato:30:g;olive oil:3:ml",
+    "prep_minutes":10,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R021",
+    "recipe_name":"Scrambled Eggs with Spinach",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":300,
+    "ingredients":"egg:2:pieces;spinach:40:g;milk:20:ml;onion:15:g;olive oil:5:ml",
+    "prep_minutes":12,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R022",
+    "recipe_name":"Ragi Banana Pancakes",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":345,
+    "ingredients":"ragi flour:45:g;banana:80:g;egg:1:piece;milk:60:ml;baking powder:2:g",
+    "prep_minutes":15,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R023",
+    "recipe_name":"Chickpea Sundal Bowl",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":310,
+    "ingredients":"chickpeas:100:g;grated coconut:10:g;mustard seeds:2:g;curry leaves:2:g;lemon juice:8:ml",
+    "prep_minutes":15,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R024",
+    "recipe_name":"Methi Thepla with Yogurt",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":350,
+    "ingredients":"whole wheat flour:65:g;methi leaves:25:g;curd:80:g;oil:5:ml;sesame seeds:3:g",
+    "prep_minutes":20,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R025",
+    "recipe_name":"Corn Capsicum Poha",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":315,
+    "ingredients":"poha:60:g;sweet corn:35:g;capsicum:30:g;onion:25:g;oil:5:ml",
+    "prep_minutes":18,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R026",
+    "recipe_name":"Millet Vegetable Porridge",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":275,
+    "ingredients":"foxtail millet:50:g;carrot:25:g;beans:25:g;peas:20:g;water:220:ml",
+    "prep_minutes":22,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R027",
+    "recipe_name":"Chicken Keema Pav",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":445,
+    "ingredients":"chicken mince:100:g;pav:2:pieces;onion:30:g;tomato:30:g;oil:5:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R028",
+    "recipe_name":"Tuna Egg Breakfast Wrap",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":405,
+    "ingredients":"tuna:70:g;egg:1:piece;whole wheat tortilla:1:piece;lettuce:20:g;yogurt:15:g",
+    "prep_minutes":12,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R029",
+    "recipe_name":"Vegetable Millet Idli",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":300,
+    "ingredients":"millet idli batter:160:g;carrot:20:g;beans:20:g;peas:20:g;sambar:100:ml",
+    "prep_minutes":25,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R030",
+    "recipe_name":"Tomato Cheese Omelette",
+    "meal_type":"Breakfast",
+    "diet":"Non-Veg",
+    "calories":330,
+    "ingredients":"egg:2:pieces;tomato:40:g;cheese:15:g;onion:15:g;oil:4:ml",
+    "prep_minutes":12,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R031",
+    "recipe_name":"Apple Cinnamon Overnight Oats",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":350,
+    "ingredients":"oats:50:g;soy milk:150:ml;apple:70:g;chia seeds:5:g;cinnamon:1:g",
+    "prep_minutes":8,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R032",
+    "recipe_name":"Peanut Butter Banana Toast",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":360,
+    "ingredients":"whole wheat bread:2:slices;peanut butter:20:g;banana:70:g",
+    "prep_minutes":7,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R033",
+    "recipe_name":"Vegetable Uttapam",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":340,
+    "ingredients":"dosa batter:180:g;onion:25:g;tomato:25:g;capsicum:20:g;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R034",
+    "recipe_name":"Tofu Scramble Wrap",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":370,
+    "ingredients":"tofu:100:g;whole wheat tortilla:1:piece;tomato:25:g;spinach:25:g;olive oil:4:ml",
+    "prep_minutes":15,
+    "cuisine":"Asian"
+  },
+  {
+    "recipe_id":"R035",
+    "recipe_name":"Spinach Corn Sandwich",
+    "meal_type":"Breakfast",
+    "diet":"Veg",
+    "calories":380,
+    "ingredients":"whole wheat bread:2:slices;spinach:40:g;sweet corn:35:g;cheese:25:g;milk:15:ml",
+    "prep_minutes":15,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R036",
+    "recipe_name":"Kerala Puttu with Kadala Curry",
+    "meal_type":"Breakfast",
+    "diet":"Vegan",
+    "calories":420,
+    "ingredients":"puttu flour:70:g;black chickpeas:100:g;coconut:15:g;onion:25:g;tomato:30:g",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R037",
+    "recipe_name":"Vegetable Biryani with Raita",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":520,
+    "ingredients":"basmati rice:100:g;carrot:35:g;beans:30:g;peas:25:g;curd:80:g",
+    "prep_minutes":40,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R038",
+    "recipe_name":"Chicken Biryani",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":620,
+    "ingredients":"basmati rice:100:g;chicken:150:g;onion:50:g;curd:40:g;oil:10:ml",
+    "prep_minutes":45,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R039",
+    "recipe_name":"Lemon Rice with Peanuts",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":430,
+    "ingredients":"cooked rice:220:g;peanuts:15:g;lemon juice:15:ml;mustard seeds:2:g;oil:5:ml",
+    "prep_minutes":15,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R040",
+    "recipe_name":"Curd Rice with Pomegranate",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":390,
+    "ingredients":"cooked rice:200:g;curd:120:g;pomegranate:30:g;ginger:3:g;mustard seeds:2:g",
+    "prep_minutes":10,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R041",
+    "recipe_name":"Sambar Rice",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":450,
+    "ingredients":"cooked rice:180:g;toor dal:45:g;drumstick:35:g;carrot:30:g;tamarind:10:g",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R042",
+    "recipe_name":"Rajma Chawal",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":510,
+    "ingredients":"cooked rice:180:g;rajma:130:g;tomato:60:g;onion:40:g;oil:5:ml",
+    "prep_minutes":35,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R043",
+    "recipe_name":"Chole with Jeera Rice",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":540,
+    "ingredients":"cooked rice:170:g;chickpeas:130:g;tomato:50:g;onion:40:g;cumin:2:g",
+    "prep_minutes":35,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R044",
+    "recipe_name":"Paneer Butter Masala with Roti",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":610,
+    "ingredients":"paneer:120:g;tomato:100:g;cream:20:ml;butter:8:g;whole wheat roti:2:pieces",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R045",
+    "recipe_name":"Palak Paneer with Rice",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":560,
+    "ingredients":"paneer:100:g;spinach:120:g;cooked rice:160:g;onion:30:g;oil:5:ml",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R046",
+    "recipe_name":"Kadai Vegetable with Chapati",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":470,
+    "ingredients":"mixed vegetables:180:g;tomato:60:g;onion:40:g;whole wheat chapati:2:pieces;oil:7:ml",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R047",
+    "recipe_name":"Aloo Gobi with Roti",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":460,
+    "ingredients":"potato:100:g;cauliflower:130:g;tomato:40:g;whole wheat roti:2:pieces;oil:6:ml",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R048",
+    "recipe_name":"Dal Tadka with Rice",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":500,
+    "ingredients":"toor dal:70:g;cooked rice:170:g;tomato:40:g;onion:30:g;ghee:5:g",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R049",
+    "recipe_name":"Vegetable Pulao",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":455,
+    "ingredients":"basmati rice:90:g;carrot:30:g;beans:30:g;peas:30:g;oil:7:ml",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R050",
+    "recipe_name":"Egg Fried Rice",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":530,
+    "ingredients":"cooked rice:220:g;egg:2:pieces;carrot:30:g;beans:25:g;soy sauce:10:ml",
+    "prep_minutes":20,
+    "cuisine":"Asian"
+  },
+  {
+    "recipe_id":"R051",
+    "recipe_name":"Chicken Curry with Rice",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":590,
+    "ingredients":"chicken:150:g;cooked rice:180:g;onion:40:g;tomato:50:g;coconut milk:30:ml",
+    "prep_minutes":35,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R052",
+    "recipe_name":"Fish Curry with Steamed Rice",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":560,
+    "ingredients":"fish:140:g;cooked rice:180:g;tamarind:15:g;tomato:40:g;onion:30:g",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R053",
+    "recipe_name":"Kerala Vegetable Avial Meal",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":480,
+    "ingredients":"mixed vegetables:180:g;coconut:20:g;raw banana:60:g;cooked rice:160:g;coconut oil:5:ml",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R054",
+    "recipe_name":"Cabbage Poriyal Rice Bowl",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":420,
+    "ingredients":"cooked rice:180:g;cabbage:120:g;grated coconut:12:g;urad dal:5:g;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R055",
+    "recipe_name":"Mushroom Peas Masala with Roti",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":475,
+    "ingredients":"mushroom:100:g;peas:60:g;tomato:50:g;onion:35:g;whole wheat roti:2:pieces",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R056",
+    "recipe_name":"Soya Chunk Pulao",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":490,
+    "ingredients":"basmati rice:85:g;soya chunks:35:g;carrot:25:g;peas:25:g;onion:30:g",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R057",
+    "recipe_name":"Chicken Shawarma Rice Bowl",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":610,
+    "ingredients":"chicken:140:g;cooked rice:170:g;cucumber:40:g;tomato:40:g;garlic sauce:25:g",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R058",
+    "recipe_name":"Mediterranean Chickpea Salad",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":390,
+    "ingredients":"chickpeas:120:g;cucumber:60:g;tomato:60:g;red onion:20:g;olive oil:8:ml",
+    "prep_minutes":15,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R059",
+    "recipe_name":"Greek Chicken Grain Bowl",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":560,
+    "ingredients":"chicken:130:g;bulgur wheat:100:g;cucumber:40:g;tomato:40:g;feta cheese:20:g",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R060",
+    "recipe_name":"Pasta Arrabbiata",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":480,
+    "ingredients":"whole wheat pasta:90:g;tomato:120:g;garlic:6:g;chilli flakes:2:g;olive oil:8:ml",
+    "prep_minutes":25,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R061",
+    "recipe_name":"Creamy Mushroom Pasta",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":590,
+    "ingredients":"pasta:90:g;mushroom:100:g;milk:80:ml;cheese:20:g;butter:6:g",
+    "prep_minutes":25,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R062",
+    "recipe_name":"Grilled Chicken Sandwich",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":495,
+    "ingredients":"chicken breast:120:g;whole wheat bread:2:slices;lettuce:20:g;tomato:30:g;mayonnaise:10:g",
+    "prep_minutes":18,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R063",
+    "recipe_name":"Vegetable Quesadilla",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":510,
+    "ingredients":"whole wheat tortilla:2:pieces;cheese:45:g;capsicum:40:g;corn:35:g;onion:20:g",
+    "prep_minutes":20,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R064",
+    "recipe_name":"Falafel Pita Pocket",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":470,
+    "ingredients":"falafel:100:g;pita bread:1:piece;lettuce:25:g;tomato:30:g;tahini:15:g",
+    "prep_minutes":20,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R065",
+    "recipe_name":"Tomato Basil Rice with Fish",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":520,
+    "ingredients":"cooked rice:170:g;fish fillet:130:g;tomato:80:g;basil:5:g;olive oil:6:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R066",
+    "recipe_name":"Baked Vegetable Rice",
+    "meal_type":"Lunch",
+    "diet":"Veg",
+    "calories":500,
+    "ingredients":"cooked rice:180:g;broccoli:50:g;carrot:40:g;cheese:25:g;milk:50:ml",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R067",
+    "recipe_name":"Millet Khichdi",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":430,
+    "ingredients":"foxtail millet:60:g;moong dal:35:g;carrot:30:g;peas:25:g;oil:5:ml",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R068",
+    "recipe_name":"Chicken Keema with Chapati",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":570,
+    "ingredients":"chicken mince:140:g;whole wheat chapati:2:pieces;tomato:50:g;onion:40:g;oil:7:ml",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R069",
+    "recipe_name":"Egg Curry with Rice",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":540,
+    "ingredients":"egg:2:pieces;cooked rice:180:g;tomato:70:g;onion:40:g;coconut milk:25:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R070",
+    "recipe_name":"Black Bean Burrito Bowl",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":520,
+    "ingredients":"cooked rice:150:g;black beans:100:g;corn:40:g;salsa:40:g;avocado:35:g",
+    "prep_minutes":20,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R071",
+    "recipe_name":"Lentil Mediterranean Couscous",
+    "meal_type":"Lunch",
+    "diet":"Vegan",
+    "calories":455,
+    "ingredients":"couscous:80:g;cooked lentils:100:g;cucumber:35:g;tomato:35:g;olive oil:6:ml",
+    "prep_minutes":20,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R072",
+    "recipe_name":"Tandoori Chicken with Jeera Rice",
+    "meal_type":"Lunch",
+    "diet":"Non-Veg",
+    "calories":585,
+    "ingredients":"chicken:160:g;curd:40:g;cooked rice:170:g;cumin:3:g;ginger garlic paste:10:g",
+    "prep_minutes":35,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R073",
+    "recipe_name":"Moong Dal Khichdi",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":390,
+    "ingredients":"rice:55:g;moong dal:45:g;carrot:25:g;peas:25:g;turmeric:2:g",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R074",
+    "recipe_name":"Vegetable Clear Soup with Toast",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":260,
+    "ingredients":"cabbage:40:g;carrot:35:g;beans:30:g;vegetable stock:250:ml;whole wheat bread:1:slice",
+    "prep_minutes":20,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R075",
+    "recipe_name":"Tomato Soup and Paneer Tikka",
+    "meal_type":"Dinner",
+    "diet":"Veg",
+    "calories":420,
+    "ingredients":"tomato:180:g;paneer:100:g;onion:20:g;curd:25:g;whole wheat bread:1:slice",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R076",
+    "recipe_name":"Grilled Paneer Salad",
+    "meal_type":"Dinner",
+    "diet":"Veg",
+    "calories":390,
+    "ingredients":"paneer:100:g;lettuce:40:g;cucumber:50:g;tomato:50:g;olive oil:5:ml",
+    "prep_minutes":15,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R077",
+    "recipe_name":"Vegetable Dalia",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":350,
+    "ingredients":"broken wheat:60:g;carrot:30:g;beans:25:g;peas:25:g;onion:20:g",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R078",
+    "recipe_name":"Roti with Lauki Chana Dal",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":430,
+    "ingredients":"whole wheat roti:2:pieces;bottle gourd:100:g;chana dal:45:g;tomato:35:g;oil:5:ml",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R079",
+    "recipe_name":"Methi Dal with Rice",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":420,
+    "ingredients":"moong dal:55:g;methi leaves:35:g;cooked rice:150:g;tomato:35:g;oil:5:ml",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R080",
+    "recipe_name":"Vegetable Stuffed Capsicum",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":330,
+    "ingredients":"capsicum:1:piece;potato:60:g;peas:30:g;carrot:25:g;oil:5:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R081",
+    "recipe_name":"Tofu Stir Fry with Brown Rice",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":460,
+    "ingredients":"tofu:120:g;brown rice:160:g;broccoli:50:g;capsicum:35:g;soy sauce:10:ml",
+    "prep_minutes":20,
+    "cuisine":"Asian"
+  },
+  {
+    "recipe_id":"R082",
+    "recipe_name":"Chickpea Spinach Curry",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":430,
+    "ingredients":"chickpeas:120:g;spinach:80:g;tomato:60:g;onion:30:g;coconut milk:25:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R083",
+    "recipe_name":"Vegetable Hakka Noodles",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":470,
+    "ingredients":"noodles:90:g;cabbage:40:g;carrot:35:g;capsicum:30:g;soy sauce:12:ml",
+    "prep_minutes":20,
+    "cuisine":"Asian"
+  },
+  {
+    "recipe_id":"R084",
+    "recipe_name":"Chicken Pepper Fry with Roti",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":520,
+    "ingredients":"chicken:150:g;whole wheat roti:2:pieces;onion:40:g;black pepper:3:g;oil:7:ml",
+    "prep_minutes":30,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R085",
+    "recipe_name":"Chicken Vegetable Soup",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":310,
+    "ingredients":"chicken breast:90:g;carrot:35:g;beans:30:g;vegetable stock:250:ml;garlic:5:g",
+    "prep_minutes":25,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R086",
+    "recipe_name":"Grilled Fish with Sauteed Vegetables",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":430,
+    "ingredients":"fish fillet:150:g;broccoli:60:g;carrot:40:g;olive oil:7:ml;lemon juice:10:ml",
+    "prep_minutes":20,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R087",
+    "recipe_name":"Egg Bhurji with Chapati",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":440,
+    "ingredients":"egg:2:pieces;whole wheat chapati:2:pieces;onion:35:g;tomato:35:g;oil:5:ml",
+    "prep_minutes":15,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R088",
+    "recipe_name":"Chicken Tikka Salad",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":390,
+    "ingredients":"chicken breast:130:g;curd:30:g;lettuce:50:g;cucumber:40:g;tomato:40:g",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R089",
+    "recipe_name":"Baked Herb Chicken and Potato",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":520,
+    "ingredients":"chicken:150:g;potato:120:g;carrot:40:g;olive oil:8:ml;mixed herbs:2:g",
+    "prep_minutes":35,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R090",
+    "recipe_name":"Lentil Vegetable Soup",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":320,
+    "ingredients":"red lentils:60:g;carrot:40:g;celery:20:g;tomato:60:g;vegetable stock:250:ml",
+    "prep_minutes":25,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R091",
+    "recipe_name":"Mediterranean Roasted Vegetable Bowl",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":400,
+    "ingredients":"couscous:65:g;zucchini:60:g;eggplant:50:g;bell pepper:40:g;olive oil:7:ml",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R092",
+    "recipe_name":"Whole Wheat Pesto Pasta",
+    "meal_type":"Dinner",
+    "diet":"Veg",
+    "calories":510,
+    "ingredients":"whole wheat pasta:85:g;basil pesto:25:g;cherry tomato:60:g;parmesan:15:g;olive oil:3:ml",
+    "prep_minutes":20,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R093",
+    "recipe_name":"Vegetable Frittata",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":350,
+    "ingredients":"egg:2:pieces;spinach:35:g;tomato:35:g;onion:20:g;milk:20:ml",
+    "prep_minutes":18,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R094",
+    "recipe_name":"Stuffed Sweet Potato with Beans",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":410,
+    "ingredients":"sweet potato:180:g;black beans:90:g;tomato:35:g;corn:25:g;lime juice:8:ml",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R095",
+    "recipe_name":"Cauliflower Peas Masala",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":360,
+    "ingredients":"cauliflower:150:g;peas:50:g;tomato:60:g;onion:30:g;coconut milk:25:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R096",
+    "recipe_name":"Soya Chunk Curry with Rice",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":480,
+    "ingredients":"soya chunks:45:g;cooked rice:160:g;tomato:50:g;onion:35:g;oil:6:ml",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R097",
+    "recipe_name":"Vegetable Tofu Lettuce Cups",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":300,
+    "ingredients":"tofu:100:g;lettuce:60:g;carrot:35:g;capsicum:30:g;soy sauce:8:ml",
+    "prep_minutes":18,
+    "cuisine":"Asian"
+  },
+  {
+    "recipe_id":"R098",
+    "recipe_name":"Grilled Chicken Wrap",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":460,
+    "ingredients":"chicken breast:120:g;whole wheat tortilla:1:piece;lettuce:25:g;tomato:30:g;yogurt:20:g",
+    "prep_minutes":18,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R099",
+    "recipe_name":"Baked Fish with Lemon Couscous",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":470,
+    "ingredients":"fish fillet:140:g;couscous:65:g;lemon juice:12:ml;zucchini:40:g;olive oil:6:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R100",
+    "recipe_name":"Minestrone Soup",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":330,
+    "ingredients":"kidney beans:50:g;pasta:25:g;carrot:35:g;tomato:70:g;vegetable stock:250:ml",
+    "prep_minutes":30,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R101",
+    "recipe_name":"Vegetable Ratatouille with Rice",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":390,
+    "ingredients":"eggplant:60:g;zucchini:60:g;tomato:80:g;bell pepper:35:g;cooked rice:130:g",
+    "prep_minutes":30,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R102",
+    "recipe_name":"Paneer Bhurji with Millet Roti",
+    "meal_type":"Dinner",
+    "diet":"Veg",
+    "calories":490,
+    "ingredients":"paneer:100:g;onion:30:g;tomato:40:g;millet roti:2:pieces;oil:5:ml",
+    "prep_minutes":20,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R103",
+    "recipe_name":"Kerala Egg Roast with Appam",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":470,
+    "ingredients":"egg:2:pieces;appam:2:pieces;onion:50:g;tomato:40:g;coconut oil:5:ml",
+    "prep_minutes":30,
+    "cuisine":"South Indian"
+  },
+  {
+    "recipe_id":"R104",
+    "recipe_name":"Cabbage Carrot Kootu",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":340,
+    "ingredients":"cabbage:100:g;carrot:50:g;moong dal:35:g;coconut:12:g;cumin:2:g",
+    "prep_minutes":25,
+    "cuisine":"North Indian"
+  },
+  {
+    "recipe_id":"R105",
+    "recipe_name":"Mushroom Barley Soup",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":315,
+    "ingredients":"mushroom:100:g;barley:45:g;carrot:30:g;onion:25:g;vegetable stock:250:ml",
+    "prep_minutes":30,
+    "cuisine":"Continental"
+  },
+  {
+    "recipe_id":"R106",
+    "recipe_name":"Continental Baked Potato with Beans",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":420,
+    "ingredients":"potato:180:g;baked beans:100:g;tomato:30:g;spring onion:10:g;olive oil:4:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R107",
+    "recipe_name":"Quinoa Vegetable Pilaf",
+    "meal_type":"Dinner",
+    "diet":"Vegan",
+    "calories":430,
+    "ingredients":"quinoa:70:g;carrot:30:g;peas:30:g;beans:25:g;olive oil:5:ml",
+    "prep_minutes":25,
+    "cuisine":"Indian"
+  },
+  {
+    "recipe_id":"R108",
+    "recipe_name":"Lemon Garlic Prawns with Rice",
+    "meal_type":"Dinner",
+    "diet":"Non-Veg",
+    "calories":490,
+    "ingredients":"prawns:140:g;cooked rice:160:g;garlic:6:g;lemon juice:12:ml;olive oil:6:ml",
+    "prep_minutes":18,
+    "cuisine":"Indian"
+  }
+]
