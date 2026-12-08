@@ -60,4 +60,4 @@ The plan-generation prompt was tightened to state that the calorie limit is the 
 - [ ] Push repository to GitHub (exclude `.streamlit/secrets.toml`)
 - [ ] Deploy to Streamlit Community Cloud and add the live URL here
 
-**Live app link:** Not deployed yet.
+**Live app link:** https://myaiportfolio44611003-64od8iq7zr9jvpaozd7nk4.streamlit.app/
